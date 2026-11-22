@@ -3066,6 +3066,11 @@
       "params_b": null,
       "updated": "2026-11-16"
     },
+    "radixark/daisyrose-27b": {
+      "intelligence_index": null,
+      "params_b": 27.8,
+      "updated": "2026-11-22"
+    },
     "recursive/flint-v1.0:free": {
       "intelligence_index": null,
       "params_b": null,
@@ -3250,6 +3255,11 @@
       "intelligence_index": 42.3,
       "params_b": 952.4,
       "updated": "2026-08-07"
+    },
+    "thinkingmachines/inkling-2-mini": {
+      "intelligence_index": null,
+      "params_b": 26.4,
+      "updated": "2026-11-22"
     },
     "thinkingmachines/inkling-2-small": {
       "intelligence_index": 30.6,
