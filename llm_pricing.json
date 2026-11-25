@@ -268,12 +268,12 @@
       "output": 0.144
     },
     "deepseek/deepseek-v4-flash-vision-exp": {
-      "input": 0.2156,
-      "output": 0.6468
+      "input": 0.44,
+      "output": 1.32
     },
     "deepseek/deepseek-v4-pro": {
-      "input": 1.28,
-      "output": 2.56
+      "input": 0.777524,
+      "output": 1.5852
     },
     "deepseek/deepseek-v4-pro-0813": {
       "input": 0.111,
@@ -284,8 +284,8 @@
       "output": 0.2028
     },
     "deepseek/deepseek-v4.1-flash-1017": {
-      "input": 0.03,
-      "output": 0.2
+      "input": 0.15,
+      "output": 0.6
     },
     "deepseek/deepseek-v4.1-flash-1017:batch": {
       "input": 0.035,
@@ -628,8 +628,8 @@
       "output": 0.14
     },
     "minimax/minimax-m2.5": {
-      "input": 0.27,
-      "output": 0.95
+      "input": 0.3,
+      "output": 1.2
     },
     "minimax/minimax-m2.7": {
       "input": 0.6,
@@ -824,7 +824,7 @@
       "output": 0.2
     },
     "nvidia/nemotron-3.5-lightning": {
-      "input": 0.05,
+      "input": 0.07,
       "output": 0.2
     },
     "nvidia/nemotron-3.5-lightning:free": {
@@ -1448,8 +1448,8 @@
       "output": 3.2
     },
     "qwen/qwen3.6-35b-a3b": {
-      "input": 0.05,
-      "output": 0.7
+      "input": 0.1,
+      "output": 0.89
     },
     "qwen/qwen3.6-flash": {
       "input": 0.1875,
@@ -1663,9 +1663,17 @@
       "input": 0.3,
       "output": 0.5
     },
+    "upstage/solar-mini-4-5": {
+      "input": 0.01,
+      "output": 0.04
+    },
     "upstage/solar-mini4": {
       "input": 0.05,
       "output": 0.2
+    },
+    "upstage/solar-pro-4-contributor": {
+      "input": 0.09,
+      "output": 0.36
     },
     "upstage/solar-pro4": {
       "input": 0.15,
@@ -1711,13 +1719,13 @@
       "input": 1.6,
       "output": 4.8
     },
-    "xiaomi/mimo-v2.5": {
-      "input": 0.4,
-      "output": 2.0
-    },
     "xiaomi/mimo-v2.6-flash": {
       "input": 0.14,
       "output": 0.28
+    },
+    "xiaomi/mimo-v2.6-flash-mopd": {
+      "input": 0.5,
+      "output": 1.0
     },
     "xiaomi/mimo-v2.6-pro": {
       "input": 0.435,
@@ -1732,8 +1740,8 @@
       "output": 2.2
     },
     "z-ai/glm-4.5-air": {
-      "input": 0.13,
-      "output": 0.85
+      "input": 0.14,
+      "output": 0.86
     },
     "z-ai/glm-4.5v": {
       "input": 0.6,
@@ -1780,8 +1788,8 @@
       "output": 1.4
     },
     "z-ai/glm-5.3-flash": {
-      "input": 0.15,
-      "output": 0.5
+      "input": 0.12,
+      "output": 0.38
     },
     "z-ai/glm-5.3-flash:batch": {
       "input": 0.023,
@@ -1824,8 +1832,8 @@
       "output": 10.0
     },
     "~deepseek/deepseek-flash-latest": {
-      "input": 0.03,
-      "output": 0.2
+      "input": 0.036,
+      "output": 0.5
     },
     "~deepseek/deepseek-pro-latest": {
       "input": 0.0999,

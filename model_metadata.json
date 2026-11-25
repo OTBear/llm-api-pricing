@@ -3326,6 +3326,11 @@
       "params_b": null,
       "updated": "2026-08-07"
     },
+    "upstage/solar-mini-4-5": {
+      "intelligence_index": null,
+      "params_b": null,
+      "updated": "2026-11-25"
+    },
     "upstage/solar-mini4": {
       "intelligence_index": null,
       "params_b": null,
@@ -3335,6 +3340,11 @@
       "intelligence_index": 14.5,
       "params_b": null,
       "updated": "2026-08-07"
+    },
+    "upstage/solar-pro-4-contributor": {
+      "intelligence_index": null,
+      "params_b": null,
+      "updated": "2026-11-25"
     },
     "upstage/solar-pro4": {
       "intelligence_index": null,
@@ -3410,6 +3420,11 @@
       "intelligence_index": null,
       "params_b": null,
       "updated": "2026-09-22"
+    },
+    "xiaomi/mimo-v2.6-flash-mopd": {
+      "intelligence_index": null,
+      "params_b": 310.8,
+      "updated": "2026-11-25"
     },
     "xiaomi/mimo-v2.6-pro": {
       "intelligence_index": 46.3,
