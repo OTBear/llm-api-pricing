@@ -1416,6 +1416,11 @@
       "params_b": null,
       "updated": "2026-11-14"
     },
+    "inclusionai/lingsante-3.1-air-vl": {
+      "intelligence_index": null,
+      "params_b": 124.8,
+      "updated": "2026-11-26"
+    },
     "inclusionai/ring-2.6-1t": {
       "intelligence_index": null,
       "params_b": null,
@@ -3295,6 +3300,11 @@
       "intelligence_index": null,
       "params_b": null,
       "updated": "2026-08-22"
+    },
+    "tngtech/deepseek-r1t2-chimera": {
+      "intelligence_index": null,
+      "params_b": 684.5,
+      "updated": "2026-11-26"
     },
     "typesafe/jev-router": {
       "intelligence_index": null,
