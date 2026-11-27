@@ -264,16 +264,16 @@
     "output": 0.144
   },
   "deepseek/deepseek-v4-flash-vision-exp": {
-    "input": 0.44,
-    "output": 1.32
+    "input": 0.2156,
+    "output": 0.6468
   },
   "deepseek/deepseek-v4-pro": {
-    "input": 0.821372,
-    "output": 1.5381
+    "input": 0.78599,
+    "output": 1.5712
   },
   "deepseek/deepseek-v4-pro-0813": {
-    "input": 0.111,
-    "output": 4.44
+    "input": 0.0999,
+    "output": 5.0
   },
   "deepseek/deepseek-v4.1-flash": {
     "input": 0.0507,
@@ -465,11 +465,11 @@
   },
   "google/gemma-3-27b-it": {
     "input": 0.08,
-    "output": 0.45
+    "output": 0.16
   },
   "google/gemma-3-4b-it": {
-    "input": 0.04,
-    "output": 0.05
+    "input": 0.05,
+    "output": 0.1
   },
   "google/gemma-4-26b-a4b-it": {
     "input": 0.09,
@@ -519,9 +519,9 @@
     "input": 0.075,
     "output": 0.225
   },
-  "inclusionai/ling-3.2-flash:free": {
-    "input": 0.0,
-    "output": 0.0
+  "inclusionai/ling-3.2-flash": {
+    "input": 0.3,
+    "output": 0.9
   },
   "inclusionai/lingsante-3.1-air-vl": {
     "input": 0.06,
@@ -568,8 +568,8 @@
     "output": 0.33
   },
   "meta-llama/llama-3.3-70b-instruct": {
-    "input": 0.71,
-    "output": 0.71
+    "input": 0.59,
+    "output": 0.79
   },
   "meta-llama/llama-4-maverick": {
     "input": 0.35,
@@ -588,8 +588,8 @@
     "output": 0.5
   },
   "meta/muse-glimmer-30b": {
-    "input": 0.35,
-    "output": 1.5
+    "input": 0.3,
+    "output": 1.2
   },
   "meta/muse-glimmer-30b:batch": {
     "input": 0.24,
@@ -751,9 +751,17 @@
     "input": 0.3,
     "output": 2.5
   },
-  "moonshotai/kimi-k2.5": {
-    "input": 0.5,
+  "moonshotai/kimi-k2": {
+    "input": 0.57,
+    "output": 2.3
+  },
+  "moonshotai/kimi-k2-0905": {
+    "input": 0.6,
     "output": 2.5
+  },
+  "moonshotai/kimi-k2.5": {
+    "input": 0.6,
+    "output": 3.0
   },
   "moonshotai/kimi-k2.6": {
     "input": 0.65,
@@ -1644,8 +1652,8 @@
     "output": 4.05
   },
   "thinkingmachines/inkling-2-mini": {
-    "input": 0.075,
-    "output": 0.3
+    "input": 0.06,
+    "output": 0.24
   },
   "thinkingmachines/inkling-2-small": {
     "input": 0.3,
@@ -1844,8 +1852,8 @@
     "output": 0.5
   },
   "~deepseek/deepseek-pro-latest": {
-    "input": 0.111,
-    "output": 4.44
+    "input": 0.0999,
+    "output": 5.0
   },
   "~deepseek/deepseek-v4-flash-latest": {
     "input": 0.04532,
