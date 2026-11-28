@@ -240,8 +240,8 @@
       "output": 0.95
     },
     "deepseek/deepseek-r1-0528": {
-      "input": 0.571,
-      "output": 2.286
+      "input": 0.5,
+      "output": 2.18
     },
     "deepseek/deepseek-v3.1-terminus": {
       "input": 0.27,
@@ -261,7 +261,7 @@
     },
     "deepseek/deepseek-v4-flash-0731": {
       "input": 0.0456,
-      "output": 0.3
+      "output": 0.27
     },
     "deepseek/deepseek-v4-flash-0731:batch": {
       "input": 0.048,
@@ -272,16 +272,16 @@
       "output": 0.6468
     },
     "deepseek/deepseek-v4-pro": {
-      "input": 0.78599,
-      "output": 1.5712
+      "input": 0.89,
+      "output": 1.5069
     },
     "deepseek/deepseek-v4-pro-0813": {
       "input": 0.0999,
       "output": 5.0
     },
     "deepseek/deepseek-v4.1-flash": {
-      "input": 0.0507,
-      "output": 0.2028
+      "input": 0.051,
+      "output": 0.567
     },
     "deepseek/deepseek-v4.1-flash-1017": {
       "input": 0.15,
@@ -472,12 +472,12 @@
       "output": 0.16
     },
     "google/gemma-3-4b-it": {
-      "input": 0.05,
-      "output": 0.1
+      "input": 0.04,
+      "output": 0.05
     },
     "google/gemma-4-26b-a4b-it": {
-      "input": 0.09,
-      "output": 0.3
+      "input": 0.0675,
+      "output": 0.225
     },
     "google/gemma-4-26b-a4b-it:free": {
       "input": 0.0,
@@ -644,8 +644,8 @@
       "output": 1.2
     },
     "minimax/minimax-m3.1-flash": {
-      "input": 0.075,
-      "output": 0.3
+      "input": 0.15,
+      "output": 0.6
     },
     "minimax/minimax-m3:batch": {
       "input": 0.224,
@@ -852,7 +852,7 @@
       "output": 0.2
     },
     "nvidia/nemotron-3.5-lightning": {
-      "input": 0.07,
+      "input": 0.05,
       "output": 0.2
     },
     "nvidia/nemotron-3.5-lightning:free": {
@@ -861,7 +861,7 @@
     },
     "nvidia/nemotron-3.5-super-vl": {
       "input": 0.15,
-      "output": 0.47
+      "output": 0.45
     },
     "nvidia/nemotron-3.5-super-vl:free": {
       "input": 0.0,
@@ -1391,10 +1391,6 @@
       "input": 0.14,
       "output": 0.8
     },
-    "qwen/qwen3-235b-a22b-thinking-2507": {
-      "input": 0.45,
-      "output": 3.5
-    },
     "qwen/qwen3-30b-a3b": {
       "input": 0.12,
       "output": 0.5
@@ -1456,8 +1452,8 @@
       "output": 3.6
     },
     "qwen/qwen3.5-9b": {
-      "input": 0.1,
-      "output": 0.25
+      "input": 0.085,
+      "output": 0.125
     },
     "qwen/qwen3.5-flash-02-23": {
       "input": 0.065,
@@ -1660,8 +1656,8 @@
       "output": 0.24
     },
     "thinkingmachines/inkling-2-small": {
-      "input": 0.3,
-      "output": 1.0
+      "input": 0.15,
+      "output": 0.5
     },
     "thinkingmachines/inkling-small": {
       "input": 0.45,
@@ -1872,8 +1868,8 @@
       "output": 10.0
     },
     "~moonshotai/kimi-latest": {
-      "input": 0.1824,
-      "output": 11.0055
+      "input": 0.1453,
+      "output": 12.2894
     },
     "~openai/gpt-astra-latest": {
       "input": 8.0,
