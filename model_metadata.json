@@ -581,6 +581,11 @@
       "params_b": 32.2,
       "updated": "2026-08-07"
     },
+    "amazon/ergo-1.0": {
+      "intelligence_index": null,
+      "params_b": 1105.6,
+      "updated": "2026-12-02"
+    },
     "amazon/nova-2-lite-v1": {
       "intelligence_index": null,
       "params_b": null,
@@ -1410,6 +1415,11 @@
       "intelligence_index": null,
       "params_b": null,
       "updated": "2026-10-03"
+    },
+    "inclusionai/ling-3.2-air": {
+      "intelligence_index": null,
+      "params_b": 127.9,
+      "updated": "2026-12-02"
     },
     "inclusionai/ling-3.2-flash": {
       "intelligence_index": null,
@@ -3161,6 +3171,11 @@
       "params_b": null,
       "updated": "2026-10-13"
     },
+    "scaledown/toolcall:free": {
+      "intelligence_index": null,
+      "params_b": null,
+      "updated": "2026-12-02"
+    },
     "stealth/crouton-alpha": {
       "intelligence_index": null,
       "params_b": null,
@@ -3601,10 +3616,25 @@
       "params_b": null,
       "updated": "2026-08-08"
     },
+    "~google/gemini-carbon-latest": {
+      "intelligence_index": null,
+      "params_b": null,
+      "updated": "2026-12-02"
+    },
     "~google/gemini-flash-latest": {
       "intelligence_index": null,
       "params_b": null,
       "updated": "2026-08-07"
+    },
+    "~google/gemini-hydrogen-latest": {
+      "intelligence_index": null,
+      "params_b": null,
+      "updated": "2026-12-02"
+    },
+    "~google/gemini-neon-latest": {
+      "intelligence_index": null,
+      "params_b": null,
+      "updated": "2026-12-02"
     },
     "~google/gemini-pro-latest": {
       "intelligence_index": null,
