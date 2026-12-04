@@ -1676,6 +1676,11 @@
       "params_b": null,
       "updated": "2026-08-25"
     },
+    "minimax/minimax-m4": {
+      "intelligence_index": null,
+      "params_b": null,
+      "updated": "2026-12-04"
+    },
     "mistralai/codestral-2508": {
       "intelligence_index": null,
       "params_b": null,

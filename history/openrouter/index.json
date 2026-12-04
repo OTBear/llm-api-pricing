@@ -226,6 +226,7 @@
   "minimax/minimax-m3.1-flash:free": "minimax/minimax-m3.1-flash_free.jsonl",
   "minimax/minimax-m3:batch": "minimax/minimax-m3_batch.jsonl",
   "minimax/minimax-m3:free": "minimax/minimax-m3_free.jsonl",
+  "minimax/minimax-m4": "minimax/minimax-m4.jsonl",
   "mistralai/codestral-2508": "mistralai/codestral-2508.jsonl",
   "mistralai/codestral-2508:batch": "mistralai/codestral-2508_batch.jsonl",
   "mistralai/devstral-2512": "mistralai/devstral-2512.jsonl",
