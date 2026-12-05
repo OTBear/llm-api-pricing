@@ -28,8 +28,8 @@
     "output": 3.0
   },
   "amazon/nova-2-lite-v1": {
-    "input": 0.3,
-    "output": 2.5
+    "input": 0.33,
+    "output": 2.75
   },
   "amazon/nova-lite-v1": {
     "input": 0.06,
@@ -46,10 +46,6 @@
   "amazon/nova-pro-v1": {
     "input": 0.8,
     "output": 3.2
-  },
-  "anthracite-org/magnum-v4-72b": {
-    "input": 2.5,
-    "output": 5.0
   },
   "anthropic/claude-fable-5": {
     "input": 10.0,
@@ -90,6 +86,18 @@
   "anthropic/claude-haiku-5.5:batch": {
     "input": 0.05,
     "output": 0.25
+  },
+  "anthropic/claude-mythos-5": {
+    "input": 10.0,
+    "output": 50.0
+  },
+  "anthropic/claude-mythos-5.1": {
+    "input": 10.0,
+    "output": 50.0
+  },
+  "anthropic/claude-mythos-5.2": {
+    "input": 8.0,
+    "output": 40.0
   },
   "anthropic/claude-opus-4.1": {
     "input": 15.0,
@@ -244,8 +252,8 @@
     "output": 1.0
   },
   "deepseek/deepseek-v3.2": {
-    "input": 0.26,
-    "output": 0.38
+    "input": 0.28,
+    "output": 0.42
   },
   "deepseek/deepseek-v3.2-exp": {
     "input": 0.27,
@@ -256,8 +264,8 @@
     "output": 0.18
   },
   "deepseek/deepseek-v4-flash-0731": {
-    "input": 0.13,
-    "output": 0.23
+    "input": 0.0458,
+    "output": 0.27
   },
   "deepseek/deepseek-v4-flash-0731:batch": {
     "input": 0.048,
@@ -272,11 +280,11 @@
     "output": 1.5069
   },
   "deepseek/deepseek-v4-pro-0813": {
-    "input": 0.2948,
+    "input": 0.1307,
     "output": 4.4
   },
   "deepseek/deepseek-v4.1-flash": {
-    "input": 0.0505,
+    "input": 0.0503,
     "output": 0.48
   },
   "deepseek/deepseek-v4.1-flash-1017": {
@@ -468,8 +476,8 @@
     "output": 0.1
   },
   "google/gemma-4-26b-a4b-it": {
-    "input": 0.09,
-    "output": 0.3
+    "input": 0.0675,
+    "output": 0.225
   },
   "google/gemma-4-26b-a4b-it:free": {
     "input": 0.0,
@@ -492,8 +500,8 @@
     "output": 0.0
   },
   "gryphe/mythomax-l2-13b": {
-    "input": 0.3,
-    "output": 0.5
+    "input": 0.08,
+    "output": 0.11
   },
   "ibm-granite/granite-4.2-8b": {
     "input": 0.06,
@@ -542,10 +550,6 @@
   "liquid/lfm-3-1.7b:free": {
     "input": 0.0,
     "output": 0.0
-  },
-  "mancer/weaver": {
-    "input": 0.3,
-    "output": 0.5
   },
   "meta-llama/llama-3.1-70b-instruct": {
     "input": 0.72,
@@ -744,8 +748,8 @@
     "output": 2.5
   },
   "moonshotai/kimi-k2.6": {
-    "input": 0.65,
-    "output": 3.41
+    "input": 0.95,
+    "output": 4.0
   },
   "moonshotai/kimi-k2.7-code": {
     "input": 0.63,
@@ -753,7 +757,7 @@
   },
   "moonshotai/kimi-k3": {
     "input": 0.192,
-    "output": 16.0
+    "output": 15.9
   },
   "moonshotai/kimi-k3.1-pro": {
     "input": 0.253,
@@ -1027,6 +1031,10 @@
     "input": 2.5,
     "output": 15.0
   },
+  "openai/gpt-5.6-cyber": {
+    "input": 12.5,
+    "output": 75.0
+  },
   "openai/gpt-5.6-luna": {
     "input": 0.2,
     "output": 1.2
@@ -1204,8 +1212,8 @@
     "output": 30.0
   },
   "openai/gpt-oss-120b": {
-    "input": 0.03,
-    "output": 0.187
+    "input": 0.09,
+    "output": 0.36
   },
   "openai/gpt-oss-120b:batch": {
     "input": 0.0296,
@@ -1412,8 +1420,8 @@
     "output": 2.0
   },
   "qwen/qwen3.6-35b-a3b": {
-    "input": 0.12,
-    "output": 0.9
+    "input": 0.102,
+    "output": 0.765
   },
   "qwen/qwen3.6-flash": {
     "input": 0.1875,
@@ -1470,6 +1478,10 @@
   "qwen/qwen3.8-omni-flash": {
     "input": 0.15,
     "output": 0.47
+  },
+  "qwen/qwen4-35b-a3b": {
+    "input": 0.06,
+    "output": 0.36
   },
   "qwen/qwen4-max": {
     "input": 1.425,
@@ -1539,6 +1551,10 @@
     "input": 0.0,
     "output": 0.0
   },
+  "stealth/tinsel-alpha": {
+    "input": 0.0,
+    "output": 0.0
+  },
   "stepfun/step-3.7-flash": {
     "input": 0.2,
     "output": 1.15
@@ -1564,8 +1580,8 @@
     "output": 0.528
   },
   "tencent/hy4": {
-    "input": 0.417,
-    "output": 1.2505
+    "input": 0.834,
+    "output": 2.501
   },
   "tencent/hy4-flash": {
     "input": 0.07,
@@ -1607,13 +1623,13 @@
     "input": 0.36,
     "output": 0.96
   },
+  "tngtech/deepseek-r1t2-chimera": {
+    "input": 1.0,
+    "output": 2.625
+  },
   "typesafe/jev-router": {
     "input": -1000000.0,
     "output": -1000000.0
-  },
-  "undi95/remm-slerp-l2-13b": {
-    "input": 0.3,
-    "output": 0.5
   },
   "upstage/solar-mini-4-5": {
     "input": 0.01,
@@ -1792,11 +1808,11 @@
     "output": 1.2
   },
   "~deepseek/deepseek-pro-latest": {
-    "input": 0.2948,
+    "input": 0.1307,
     "output": 4.4
   },
   "~deepseek/deepseek-v4-flash-latest": {
-    "input": 0.0456,
+    "input": 0.0458,
     "output": 0.27
   },
   "~google/gemini-carbon-latest": {
