@@ -232,8 +232,8 @@
     "output": 0.15
   },
   "deepseek/deepseek-chat": {
-    "input": 0.2574,
-    "output": 1.0287
+    "input": 0.32,
+    "output": 0.89
   },
   "deepseek/deepseek-chat-v3-0324": {
     "input": 0.25,
@@ -264,8 +264,8 @@
     "output": 0.18
   },
   "deepseek/deepseek-v4-flash-0731": {
-    "input": 0.0458,
-    "output": 0.27
+    "input": 0.06,
+    "output": 0.18
   },
   "deepseek/deepseek-v4-flash-0731:batch": {
     "input": 0.048,
@@ -655,10 +655,6 @@
     "input": 0.15,
     "output": 0.45
   },
-  "mistralai/devstral-2512": {
-    "input": 0.4,
-    "output": 2.0
-  },
   "mistralai/ministral-14b-2512": {
     "input": 0.2,
     "output": 0.2
@@ -674,14 +670,6 @@
   "mistralai/ministral-8b-2512:batch": {
     "input": 0.075,
     "output": 0.075
-  },
-  "mistralai/mistral-large": {
-    "input": 2.0,
-    "output": 6.0
-  },
-  "mistralai/mistral-large-2407": {
-    "input": 2.0,
-    "output": 6.0
   },
   "mistralai/mistral-large-2512": {
     "input": 0.5,
@@ -707,10 +695,6 @@
     "input": 0.029,
     "output": 0.03
   },
-  "mistralai/mistral-saba": {
-    "input": 0.2,
-    "output": 0.6
-  },
   "mistralai/mistral-small-24b-instruct-2501": {
     "input": 0.05,
     "output": 0.08
@@ -730,10 +714,6 @@
   "mistralai/mistral-small-3.2-24b-instruct": {
     "input": 0.075,
     "output": 0.2
-  },
-  "mistralai/mixtral-8x22b-instruct": {
-    "input": 2.0,
-    "output": 6.0
   },
   "mistralai/pixtral-large-2502": {
     "input": 2.0,
@@ -761,7 +741,7 @@
   },
   "moonshotai/kimi-k3.1-pro": {
     "input": 0.253,
-    "output": 8.8
+    "output": 8.1
   },
   "moonshotai/kimi-k3.1-pro:batch": {
     "input": 0.372,
@@ -834,18 +814,6 @@
   "nvidia/switchyard": {
     "input": -1000000.0,
     "output": -1000000.0
-  },
-  "openai/gpt-3.5-turbo-0613": {
-    "input": 1.0,
-    "output": 2.0
-  },
-  "openai/gpt-3.5-turbo-16k": {
-    "input": 3.0,
-    "output": 4.0
-  },
-  "openai/gpt-4": {
-    "input": 30.0,
-    "output": 60.0
   },
   "openai/gpt-4.1": {
     "input": 2.0,
@@ -1220,8 +1188,8 @@
     "output": 0.136
   },
   "openai/gpt-oss-20b": {
-    "input": 0.17,
-    "output": 0.36
+    "input": 0.03,
+    "output": 0.13
   },
   "openai/gpt-oss-20b:batch": {
     "input": 0.024,
@@ -1400,8 +1368,8 @@
     "output": 3.6
   },
   "qwen/qwen3.5-9b": {
-    "input": 0.085,
-    "output": 0.125
+    "input": 0.083,
+    "output": 0.122
   },
   "qwen/qwen3.5-flash-02-23": {
     "input": 0.065,
@@ -1420,8 +1388,8 @@
     "output": 2.0
   },
   "qwen/qwen3.6-35b-a3b": {
-    "input": 0.102,
-    "output": 0.765
+    "input": 0.119,
+    "output": 0.895
   },
   "qwen/qwen3.6-flash": {
     "input": 0.1875,
