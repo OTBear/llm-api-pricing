@@ -841,6 +841,11 @@
       "params_b": 423.5,
       "updated": "2026-08-07"
     },
+    "baidu/ernie-5.5-flash-preview": {
+      "intelligence_index": null,
+      "params_b": 299.6,
+      "updated": "2026-12-07"
+    },
     "baidu/ernie-5.5-flash-preview:free": {
       "intelligence_index": null,
       "params_b": null,

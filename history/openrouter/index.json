@@ -59,6 +59,7 @@
   "arcee-ai/trinity-large-thinking": "arcee-ai/trinity-large-thinking.jsonl",
   "arcee-ai/virtuoso-large": "arcee-ai/virtuoso-large.jsonl",
   "baidu/ernie-4.5-vl-424b-a47b": "baidu/ernie-4.5-vl-424b-a47b.jsonl",
+  "baidu/ernie-5.5-flash-preview": "baidu/ernie-5.5-flash-preview.jsonl",
   "baidu/ernie-5.5-flash-preview:free": "baidu/ernie-5.5-flash-preview_free.jsonl",
   "baidu/ernie-light-dt-1.0-intl": "baidu/ernie-light-dt-1.0-intl.jsonl",
   "bytedance-seed/seed-1.6": "bytedance-seed/seed-1.6.jsonl",

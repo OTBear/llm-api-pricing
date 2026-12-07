@@ -187,9 +187,9 @@
       "input": 1.0,
       "output": 5.0
     },
-    "baidu/ernie-5.5-flash-preview:free": {
-      "input": 0.0,
-      "output": 0.0
+    "baidu/ernie-5.5-flash-preview": {
+      "input": 0.28,
+      "output": 1.13
     },
     "baidu/ernie-light-dt-1.0-intl": {
       "input": 1.13,
@@ -280,11 +280,11 @@
       "output": 0.6468
     },
     "deepseek/deepseek-v4-pro": {
-      "input": 0.89,
-      "output": 1.5069
+      "input": 0.75726,
+      "output": 1.5851
     },
     "deepseek/deepseek-v4-pro-0813": {
-      "input": 0.1307,
+      "input": 0.1259,
       "output": 4.4
     },
     "deepseek/deepseek-v4.1-flash": {
@@ -473,15 +473,15 @@
     },
     "google/gemma-3-27b-it": {
       "input": 0.08,
-      "output": 0.45
+      "output": 0.16
     },
     "google/gemma-3-4b-it": {
       "input": 0.05,
       "output": 0.1
     },
     "google/gemma-4-26b-a4b-it": {
-      "input": 0.0675,
-      "output": 0.225
+      "input": 0.09,
+      "output": 0.27
     },
     "google/gemma-4-26b-a4b-it:free": {
       "input": 0.0,
@@ -527,9 +527,13 @@
       "input": 0.5,
       "output": 1.0
     },
+    "inclusionai/ling-3.2-flash": {
+      "input": 0.3,
+      "output": 0.9
+    },
     "inclusionai/lingsante-3.1-air-vl": {
-      "input": 0.06,
-      "output": 0.18
+      "input": 0.12,
+      "output": 0.36
     },
     "inference-net/schematron-v2-small": {
       "input": 0.05,
@@ -640,8 +644,8 @@
       "output": 1.2
     },
     "minimax/minimax-m3.1-flash": {
-      "input": 0.15,
-      "output": 0.6
+      "input": 0.075,
+      "output": 0.3
     },
     "minimax/minimax-m3:batch": {
       "input": 0.224,
@@ -1372,8 +1376,8 @@
       "output": 3.6
     },
     "qwen/qwen3.5-9b": {
-      "input": 0.083,
-      "output": 0.122
+      "input": 0.085,
+      "output": 0.125
     },
     "qwen/qwen3.5-flash-02-23": {
       "input": 0.065,
@@ -1389,11 +1393,11 @@
     },
     "qwen/qwen3.6-27b": {
       "input": 0.25,
-      "output": 2.0
+      "output": 2.43
     },
     "qwen/qwen3.6-35b-a3b": {
-      "input": 0.119,
-      "output": 0.895
+      "input": 0.117,
+      "output": 0.878
     },
     "qwen/qwen3.6-flash": {
       "input": 0.1875,
@@ -1548,8 +1552,8 @@
       "output": 0.295
     },
     "tencent/hy3": {
-      "input": 0.132,
-      "output": 0.528
+      "input": 0.0825,
+      "output": 0.33
     },
     "tencent/hy4": {
       "input": 0.834,
@@ -1660,8 +1664,8 @@
       "output": 0.28
     },
     "xiaomi/mimo-v2.6-flash-mopd": {
-      "input": 0.25,
-      "output": 0.5
+      "input": 0.5,
+      "output": 1.0
     },
     "xiaomi/mimo-v2.6-pro": {
       "input": 0.435,
@@ -1720,8 +1724,8 @@
       "output": 1.4
     },
     "z-ai/glm-5.3-flash": {
-      "input": 0.15,
-      "output": 0.5
+      "input": 0.0399,
+      "output": 0.0784
     },
     "z-ai/glm-5.3-flash:batch": {
       "input": 0.023,
@@ -1780,7 +1784,7 @@
       "output": 1.2
     },
     "~deepseek/deepseek-pro-latest": {
-      "input": 0.1307,
+      "input": 0.1259,
       "output": 4.4
     },
     "~deepseek/deepseek-v4-flash-latest": {
@@ -1848,8 +1852,8 @@
       "output": 6.0
     },
     "~z-ai/glm-flash-latest": {
-      "input": 0.0356,
-      "output": 0.0815
+      "input": 0.0399,
+      "output": 0.0784
     },
     "~z-ai/glm-flash-latest:tee": {
       "input": 0.08,
