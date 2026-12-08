@@ -586,6 +586,11 @@
       "params_b": 1105.6,
       "updated": "2026-12-02"
     },
+    "amazon/ergo-1.0:tee": {
+      "intelligence_index": null,
+      "params_b": null,
+      "updated": "2026-12-08"
+    },
     "amazon/nova-2-lite-v1": {
       "intelligence_index": null,
       "params_b": null,
@@ -1146,6 +1151,11 @@
       "params_b": null,
       "updated": "2026-08-07"
     },
+    "google/gemini-3.1-flash-lite-image:batch": {
+      "intelligence_index": null,
+      "params_b": null,
+      "updated": "2026-12-08"
+    },
     "google/gemini-3.1-flash-lite-preview": {
       "intelligence_index": 25.6,
       "params_b": null,
@@ -1266,6 +1276,16 @@
       "params_b": null,
       "updated": "2026-10-07"
     },
+    "google/gemini-nano-banana-2.1:batch": {
+      "intelligence_index": null,
+      "params_b": null,
+      "updated": "2026-12-08"
+    },
+    "google/gemini-nano-banana-3": {
+      "intelligence_index": null,
+      "params_b": null,
+      "updated": "2026-12-08"
+    },
     "google/gemini-omni-1.1-flash": {
       "intelligence_index": null,
       "params_b": null,
@@ -1311,6 +1331,11 @@
       "params_b": null,
       "updated": "2026-08-07"
     },
+    "google/gemma-4-26b-a4b-it:tee": {
+      "intelligence_index": null,
+      "params_b": null,
+      "updated": "2026-12-08"
+    },
     "google/gemma-4-31b-it": {
       "intelligence_index": 22.3,
       "params_b": 31.3,
@@ -1325,6 +1350,11 @@
       "intelligence_index": null,
       "params_b": null,
       "updated": "2026-08-07"
+    },
+    "google/gemma-4-31b-it:tee": {
+      "intelligence_index": null,
+      "params_b": null,
+      "updated": "2026-12-08"
     },
     "google/lyria-3-clip-preview": {
       "intelligence_index": null,
@@ -1575,6 +1605,11 @@
       "intelligence_index": null,
       "params_b": null,
       "updated": "2026-11-10"
+    },
+    "meta/muse-ember-1.1:free": {
+      "intelligence_index": null,
+      "params_b": null,
+      "updated": "2026-12-08"
     },
     "meta/muse-glimmer-30b": {
       "intelligence_index": null,
@@ -2981,6 +3016,11 @@
       "params_b": 27.8,
       "updated": "2026-08-07"
     },
+    "qwen/qwen3.5-27b:tee": {
+      "intelligence_index": null,
+      "params_b": null,
+      "updated": "2026-12-08"
+    },
     "qwen/qwen3.5-35b-a3b": {
       "intelligence_index": 24.3,
       "params_b": 36.0,
@@ -3020,6 +3060,11 @@
       "intelligence_index": 37.7,
       "params_b": 27.8,
       "updated": "2026-08-07"
+    },
+    "qwen/qwen3.6-27b:tee": {
+      "intelligence_index": null,
+      "params_b": null,
+      "updated": "2026-12-08"
     },
     "qwen/qwen3.6-35b-a3b": {
       "intelligence_index": 32.1,
@@ -3086,6 +3131,11 @@
       "params_b": null,
       "updated": "2026-09-18"
     },
+    "qwen/qwen3.8-27b:tee": {
+      "intelligence_index": null,
+      "params_b": null,
+      "updated": "2026-12-08"
+    },
     "qwen/qwen3.8-flash": {
       "intelligence_index": null,
       "params_b": null,
@@ -3120,6 +3170,11 @@
       "intelligence_index": null,
       "params_b": 56.8,
       "updated": "2026-12-05"
+    },
+    "qwen/qwen4-35b-a3b:tee": {
+      "intelligence_index": null,
+      "params_b": null,
+      "updated": "2026-12-08"
     },
     "qwen/qwen4-max": {
       "intelligence_index": null,
@@ -3340,6 +3395,11 @@
       "intelligence_index": null,
       "params_b": 26.4,
       "updated": "2026-11-22"
+    },
+    "thinkingmachines/inkling-2-mini:tee": {
+      "intelligence_index": null,
+      "params_b": null,
+      "updated": "2026-12-08"
     },
     "thinkingmachines/inkling-2-small": {
       "intelligence_index": 30.6,
@@ -3575,6 +3635,11 @@
       "intelligence_index": 41,
       "params_b": 753.9,
       "updated": "2026-08-07"
+    },
+    "z-ai/glm-5.1:tee": {
+      "intelligence_index": null,
+      "params_b": null,
+      "updated": "2026-12-08"
     },
     "z-ai/glm-5.2": {
       "intelligence_index": 52.6,
