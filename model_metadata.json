@@ -2611,6 +2611,16 @@
       "params_b": null,
       "updated": "2026-11-18"
     },
+    "openai/gpt-6.3-astra": {
+      "intelligence_index": null,
+      "params_b": null,
+      "updated": "2026-12-11"
+    },
+    "openai/gpt-6.3-astra:batch": {
+      "intelligence_index": null,
+      "params_b": null,
+      "updated": "2026-12-11"
+    },
     "openai/gpt-audio": {
       "intelligence_index": null,
       "params_b": null,
