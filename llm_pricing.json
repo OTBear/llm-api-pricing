@@ -32,8 +32,8 @@
       "output": 3.0
     },
     "amazon/ergo-1.0:tee": {
-      "input": 0.765,
-      "output": 2.385
+      "input": 0.6375,
+      "output": 1.9875
     },
     "amazon/nova-2-lite-v1": {
       "input": 0.33,
@@ -280,20 +280,20 @@
       "output": 0.6468
     },
     "deepseek/deepseek-v4-pro": {
-      "input": 0.49193,
-      "output": 1.5862
+      "input": 0.89,
+      "output": 1.5069
     },
     "deepseek/deepseek-v4-pro-0813": {
       "input": 0.55,
       "output": 2.0
     },
     "deepseek/deepseek-v4.1-flash": {
-      "input": 0.05,
-      "output": 0.48
+      "input": 0.15,
+      "output": 0.2
     },
     "deepseek/deepseek-v4.1-flash-1017": {
-      "input": 0.045,
-      "output": 0.25
+      "input": 0.15,
+      "output": 0.6
     },
     "deepseek/deepseek-v4.1-flash-1017:batch": {
       "input": 0.035,
@@ -768,8 +768,8 @@
       "output": 3.5
     },
     "moonshotai/kimi-k3": {
-      "input": 0.192,
-      "output": 15.9
+      "input": 1.5,
+      "output": 7.5
     },
     "moonshotai/kimi-k3.1-pro": {
       "input": 0.253,
@@ -1372,8 +1372,8 @@
       "output": 3.0
     },
     "qwen/qwen3.5-9b": {
-      "input": 0.085,
-      "output": 0.125
+      "input": 0.083,
+      "output": 0.122
     },
     "qwen/qwen3.5-flash-02-23": {
       "input": 0.065,
@@ -1396,8 +1396,8 @@
       "output": 2.43
     },
     "qwen/qwen3.6-35b-a3b": {
-      "input": 0.116,
-      "output": 0.872
+      "input": 0.12,
+      "output": 0.9
     },
     "qwen/qwen3.6-flash": {
       "input": 0.1875,
@@ -1440,8 +1440,8 @@
       "output": 1.25
     },
     "qwen/qwen3.8-flash": {
-      "input": 0.113,
-      "output": 0.382
+      "input": 0.15,
+      "output": 0.47
     },
     "qwen/qwen3.8-max-0902": {
       "input": 2.0,
@@ -1464,8 +1464,8 @@
       "output": 0.144
     },
     "qwen/qwen4-35b-a3b:tee": {
-      "input": 0.039,
-      "output": 0.29
+      "input": 0.029,
+      "output": 0.175
     },
     "qwen/qwen4-max": {
       "input": 1.425,
@@ -1576,8 +1576,8 @@
       "output": 0.4
     },
     "thinkingmachines/inkling": {
-      "input": 1.25,
-      "output": 5.0625
+      "input": 1.2,
+      "output": 5.0
     },
     "thinkingmachines/inkling-2-mini": {
       "input": 0.06,
@@ -1728,8 +1728,8 @@
       "output": 1.4
     },
     "z-ai/glm-5.3-flash": {
-      "input": 0.105,
-      "output": 0.34
+      "input": 0.074,
+      "output": 0.24
     },
     "z-ai/glm-5.3-flash:batch": {
       "input": 0.023,
