@@ -1046,6 +1046,11 @@
       "params_b": null,
       "updated": "2026-12-03"
     },
+    "deepseek/deepseek-v4.1-flash-1214": {
+      "intelligence_index": null,
+      "params_b": 763.2,
+      "updated": "2026-12-14"
+    },
     "deepseek/deepseek-v4.1-flash:batch": {
       "intelligence_index": null,
       "params_b": null,
@@ -3706,6 +3711,11 @@
       "params_b": null,
       "updated": "2026-09-09"
     },
+    "z-ai/glm-5.3:free": {
+      "intelligence_index": null,
+      "params_b": null,
+      "updated": "2026-12-14"
+    },
     "z-ai/glm-5.4": {
       "intelligence_index": null,
       "params_b": null,
@@ -3850,6 +3860,11 @@
       "intelligence_index": null,
       "params_b": null,
       "updated": "2026-08-20"
+    },
+    "~z-ai/glm-latest:free": {
+      "intelligence_index": null,
+      "params_b": null,
+      "updated": "2026-12-14"
     }
   }
 }
