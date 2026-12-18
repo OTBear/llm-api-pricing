@@ -1056,6 +1056,11 @@
       "params_b": null,
       "updated": "2026-12-16"
     },
+    "deepseek/deepseek-v4.1-flash-1214:tee": {
+      "intelligence_index": null,
+      "params_b": null,
+      "updated": "2026-12-18"
+    },
     "deepseek/deepseek-v4.1-flash:batch": {
       "intelligence_index": null,
       "params_b": null,
@@ -1800,6 +1805,16 @@
       "intelligence_index": null,
       "params_b": null,
       "updated": "2026-08-28"
+    },
+    "mistralai/mistral-5-flash": {
+      "intelligence_index": null,
+      "params_b": null,
+      "updated": "2026-12-18"
+    },
+    "mistralai/mistral-5-nano": {
+      "intelligence_index": null,
+      "params_b": null,
+      "updated": "2026-12-18"
     },
     "mistralai/mistral-large": {
       "intelligence_index": null,
