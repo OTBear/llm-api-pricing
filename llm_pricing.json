@@ -28,8 +28,8 @@
       "output": 1.6
     },
     "amazon/ergo-1.0": {
-      "input": 0.78,
-      "output": 2.34
+      "input": 1.0,
+      "output": 3.0
     },
     "amazon/ergo-1.0:batch": {
       "input": 0.5,
@@ -296,8 +296,8 @@
       "output": 0.48
     },
     "deepseek/deepseek-v4.1-flash-1017": {
-      "input": 0.1,
-      "output": 0.4
+      "input": 0.098,
+      "output": 0.294
     },
     "deepseek/deepseek-v4.1-flash-1017:batch": {
       "input": 0.035,
@@ -308,7 +308,7 @@
       "output": 1.2
     },
     "deepseek/deepseek-v4.1-flash-1214": {
-      "input": 0.15,
+      "input": 0.034,
       "output": 0.6
     },
     "deepseek/deepseek-v4.1-flash-1214:batch": {
@@ -509,7 +509,7 @@
     },
     "google/gemma-3-27b-it": {
       "input": 0.08,
-      "output": 0.16
+      "output": 0.45
     },
     "google/gemma-3-4b-it": {
       "input": 0.05,
@@ -1824,7 +1824,7 @@
       "output": 10.0
     },
     "~deepseek/deepseek-flash-latest": {
-      "input": 0.15,
+      "input": 0.034,
       "output": 0.6
     },
     "~deepseek/deepseek-flash-latest:tee": {
