@@ -3516,6 +3516,11 @@
       "params_b": null,
       "updated": "2026-11-10"
     },
+    "thinkingmachines/inkling-2-small:tee": {
+      "intelligence_index": null,
+      "params_b": null,
+      "updated": "2026-12-21"
+    },
     "thinkingmachines/inkling-small": {
       "intelligence_index": 41.2,
       "params_b": 266.0,
@@ -3806,6 +3811,11 @@
       "params_b": null,
       "updated": "2026-12-14"
     },
+    "z-ai/glm-5.3:tee": {
+      "intelligence_index": null,
+      "params_b": null,
+      "updated": "2026-12-21"
+    },
     "z-ai/glm-5.4": {
       "intelligence_index": null,
       "params_b": null,
@@ -3965,6 +3975,11 @@
       "intelligence_index": null,
       "params_b": null,
       "updated": "2026-12-14"
+    },
+    "~z-ai/glm-latest:tee": {
+      "intelligence_index": null,
+      "params_b": null,
+      "updated": "2026-12-21"
     }
   }
 }

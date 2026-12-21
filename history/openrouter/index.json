@@ -598,6 +598,7 @@
   "thinkingmachines/inkling-2-mini:tee": "thinkingmachines/inkling-2-mini_tee.jsonl",
   "thinkingmachines/inkling-2-small": "thinkingmachines/inkling-2-small.jsonl",
   "thinkingmachines/inkling-2-small:free": "thinkingmachines/inkling-2-small_free.jsonl",
+  "thinkingmachines/inkling-2-small:tee": "thinkingmachines/inkling-2-small_tee.jsonl",
   "thinkingmachines/inkling-small": "thinkingmachines/inkling-small.jsonl",
   "thinkingmachines/inkling-small:batch": "thinkingmachines/inkling-small_batch.jsonl",
   "thinkingmachines/inkling-small:free": "thinkingmachines/inkling-small_free.jsonl",
@@ -656,6 +657,7 @@
   "z-ai/glm-5.3-prime": "z-ai/glm-5.3-prime.jsonl",
   "z-ai/glm-5.3:batch": "z-ai/glm-5.3_batch.jsonl",
   "z-ai/glm-5.3:free": "z-ai/glm-5.3_free.jsonl",
+  "z-ai/glm-5.3:tee": "z-ai/glm-5.3_tee.jsonl",
   "z-ai/glm-5.4": "z-ai/glm-5.4.jsonl",
   "z-ai/glm-5v-turbo": "z-ai/glm-5v-turbo.jsonl",
   "~anthropic/claude-fable-latest": "anthropic/claude-fable-latest.jsonl",
@@ -687,5 +689,6 @@
   "~z-ai/glm-flash-latest": "z-ai/glm-flash-latest.jsonl",
   "~z-ai/glm-flash-latest:tee": "z-ai/glm-flash-latest_tee.jsonl",
   "~z-ai/glm-latest": "z-ai/glm-latest.jsonl",
-  "~z-ai/glm-latest:free": "z-ai/glm-latest_free.jsonl"
+  "~z-ai/glm-latest:free": "z-ai/glm-latest_free.jsonl",
+  "~z-ai/glm-latest:tee": "z-ai/glm-latest_tee.jsonl"
 }

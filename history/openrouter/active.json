@@ -409,6 +409,7 @@
   "thinkingmachines/inkling-2-mini",
   "thinkingmachines/inkling-2-mini:tee",
   "thinkingmachines/inkling-2-small",
+  "thinkingmachines/inkling-2-small:tee",
   "thinkingmachines/inkling-small",
   "thinkingmachines/inkling-small:batch",
   "tngtech/deepseek-r1t2-chimera",
@@ -448,6 +449,7 @@
   "z-ai/glm-5.3-prime",
   "z-ai/glm-5.3:batch",
   "z-ai/glm-5.3:free",
+  "z-ai/glm-5.3:tee",
   "z-ai/glm-5.4",
   "z-ai/glm-5v-turbo",
   "~anthropic/claude-fable-latest",
@@ -477,5 +479,6 @@
   "~z-ai/glm-flash-latest",
   "~z-ai/glm-flash-latest:tee",
   "~z-ai/glm-latest",
-  "~z-ai/glm-latest:free"
+  "~z-ai/glm-latest:free",
+  "~z-ai/glm-latest:tee"
 ]
