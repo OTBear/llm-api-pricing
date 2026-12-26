@@ -2026,6 +2026,11 @@
       "params_b": null,
       "updated": "2026-12-22"
     },
+    "moonshotai/kimi-k3.2-flash": {
+      "intelligence_index": null,
+      "params_b": null,
+      "updated": "2026-12-26"
+    },
     "moonshotai/kimi-k3:batch": {
       "intelligence_index": null,
       "params_b": null,
@@ -3520,6 +3525,11 @@
       "intelligence_index": null,
       "params_b": 220.3,
       "updated": "2026-12-24"
+    },
+    "tencent/hy4.1-flash:tee": {
+      "intelligence_index": null,
+      "params_b": null,
+      "updated": "2026-12-26"
     },
     "thedrummer/cydonia-24b-v4.1": {
       "intelligence_index": null,
