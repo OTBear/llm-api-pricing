@@ -1006,6 +1006,11 @@
       "params_b": 685.4,
       "updated": "2026-08-07"
     },
+    "deepseek/deepseek-v3.2:tee": {
+      "intelligence_index": null,
+      "params_b": null,
+      "updated": "2026-12-27"
+    },
     "deepseek/deepseek-v4-flash": {
       "intelligence_index": null,
       "params_b": 290.9,
@@ -1686,6 +1691,11 @@
       "params_b": 29.8,
       "updated": "2026-12-19"
     },
+    "meta/muse-glimmer-1.5:tee": {
+      "intelligence_index": null,
+      "params_b": null,
+      "updated": "2026-12-27"
+    },
     "meta/muse-glimmer-30b": {
       "intelligence_index": null,
       "params_b": 29.8,
@@ -1915,6 +1925,11 @@
       "intelligence_index": null,
       "params_b": 12.2,
       "updated": "2026-08-07"
+    },
+    "mistralai/mistral-nemo:tee": {
+      "intelligence_index": null,
+      "params_b": null,
+      "updated": "2026-12-27"
     },
     "mistralai/mistral-saba": {
       "intelligence_index": null,
@@ -2756,6 +2771,11 @@
       "params_b": null,
       "updated": "2026-08-29"
     },
+    "openai/gpt-oss-120b:tee": {
+      "intelligence_index": null,
+      "params_b": null,
+      "updated": "2026-12-27"
+    },
     "openai/gpt-oss-20b": {
       "intelligence_index": 15.2,
       "params_b": 21.5,
@@ -3041,6 +3061,11 @@
       "params_b": 30.5,
       "updated": "2026-08-07"
     },
+    "qwen/qwen3-30b-a3b-instruct-2507:tee": {
+      "intelligence_index": null,
+      "params_b": null,
+      "updated": "2026-12-27"
+    },
     "qwen/qwen3-30b-a3b-thinking-2507": {
       "intelligence_index": 14.6,
       "params_b": 30.5,
@@ -3075,6 +3100,11 @@
       "intelligence_index": 21.3,
       "params_b": 79.7,
       "updated": "2026-08-07"
+    },
+    "qwen/qwen3-coder-next:tee": {
+      "intelligence_index": null,
+      "params_b": null,
+      "updated": "2026-12-27"
     },
     "qwen/qwen3-coder-plus": {
       "intelligence_index": null,
@@ -3115,6 +3145,11 @@
       "intelligence_index": null,
       "params_b": 31.1,
       "updated": "2026-08-07"
+    },
+    "qwen/qwen3-vl-30b-a3b-instruct:tee": {
+      "intelligence_index": null,
+      "params_b": null,
+      "updated": "2026-12-27"
     },
     "qwen/qwen3-vl-30b-a3b-thinking": {
       "intelligence_index": null,
