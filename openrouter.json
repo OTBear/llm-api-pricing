@@ -28,8 +28,8 @@
     "output": 3.0
   },
   "amazon/ergo-1.0:batch": {
-    "input": 0.485,
-    "output": 1.466
+    "input": 0.5,
+    "output": 1.337
   },
   "amazon/ergo-1.0:tee": {
     "input": 1.6,
@@ -106,10 +106,6 @@
   "anthropic/claude-opus-4.1": {
     "input": 15.0,
     "output": 75.0
-  },
-  "anthropic/claude-opus-4.1:batch": {
-    "input": 7.5,
-    "output": 37.5
   },
   "anthropic/claude-opus-4.5": {
     "input": 5.0,
@@ -228,8 +224,8 @@
     "output": 0.2
   },
   "cognitivecomputations/dolphin-mistral-24b-venice-edition": {
-    "input": 0.1,
-    "output": 0.45
+    "input": 0.2,
+    "output": 0.9
   },
   "cohere/command-a": {
     "input": 2.5,
@@ -328,8 +324,8 @@
     "output": 0.1
   },
   "deepseek/deepseek-v4.1-flash-1214:batch": {
-    "input": 0.02,
-    "output": 0.115
+    "input": 0.023,
+    "output": 0.135
   },
   "deepseek/deepseek-v4.1-flash-1214:tee": {
     "input": 0.21,
@@ -355,10 +351,6 @@
     "input": 0.1,
     "output": 0.4
   },
-  "google/gemini-2.5-pro-preview": {
-    "input": 1.25,
-    "output": 10.0
-  },
   "google/gemini-3-flash-preview": {
     "input": 0.5,
     "output": 3.0
@@ -371,15 +363,7 @@
     "input": 2.0,
     "output": 12.0
   },
-  "google/gemini-3-pro-image-preview": {
-    "input": 2.0,
-    "output": 12.0
-  },
   "google/gemini-3.1-flash-image": {
-    "input": 0.5,
-    "output": 3.0
-  },
-  "google/gemini-3.1-flash-image-preview": {
     "input": 0.5,
     "output": 3.0
   },
@@ -394,10 +378,6 @@
   "google/gemini-3.1-flash-lite-image:batch": {
     "input": 0.125,
     "output": 0.75
-  },
-  "google/gemini-3.1-flash-lite-preview": {
-    "input": 0.25,
-    "output": 1.5
   },
   "google/gemini-3.1-flash-lite:batch": {
     "input": 0.125,
@@ -536,8 +516,8 @@
     "output": 0.1
   },
   "google/gemma-4-26b-a4b-it": {
-    "input": 0.05625,
-    "output": 0.16875
+    "input": 0.075,
+    "output": 0.225
   },
   "google/gemma-4-26b-a4b-it:free": {
     "input": 0.0,
@@ -548,8 +528,8 @@
     "output": 0.117
   },
   "google/gemma-4-31b-it": {
-    "input": 0.069,
-    "output": 0.116
+    "input": 0.06,
+    "output": 0.1
   },
   "google/gemma-4-31b-it:free": {
     "input": 0.0,
@@ -580,8 +560,8 @@
     "output": 0.15
   },
   "inclusionai/ling-3.1-flash": {
-    "input": 0.075,
-    "output": 0.225
+    "input": 0.4,
+    "output": 1.2
   },
   "inclusionai/ling-3.2-air": {
     "input": 0.5,
@@ -660,7 +640,7 @@
     "output": 0.35
   },
   "meta/muse-glimmer-1.5": {
-    "input": 0.29,
+    "input": 0.3,
     "output": 1.2
   },
   "meta/muse-glimmer-1.5:tee": {
@@ -712,8 +692,8 @@
     "output": 1.2
   },
   "minimax/minimax-m3.1-flash": {
-    "input": 0.15,
-    "output": 0.6
+    "input": 0.075,
+    "output": 0.3
   },
   "minimax/minimax-m3:batch": {
     "input": 0.224,
@@ -884,8 +864,8 @@
     "output": 0.0
   },
   "nvidia/nemotron-3.5-lightning": {
-    "input": 0.025,
-    "output": 0.1
+    "input": 0.05,
+    "output": 0.16
   },
   "nvidia/nemotron-3.5-lightning:free": {
     "input": 0.0,
@@ -1516,8 +1496,8 @@
     "output": 6.0
   },
   "qwen/qwen3.8-27b": {
-    "input": 0.04,
-    "output": 2.3
+    "input": 0.06,
+    "output": 1.96
   },
   "qwen/qwen3.8-27b:batch": {
     "input": 0.16,
