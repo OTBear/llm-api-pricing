@@ -28,8 +28,8 @@
     "output": 3.0
   },
   "amazon/ergo-1.0:batch": {
-    "input": 0.5,
-    "output": 1.337
+    "input": 0.496,
+    "output": 1.451
   },
   "amazon/ergo-1.0:tee": {
     "input": 1.6,
@@ -296,8 +296,8 @@
     "output": 0.6468
   },
   "deepseek/deepseek-v4-pro": {
-    "input": 0.89,
-    "output": 1.5069
+    "input": 0.9,
+    "output": 1.7
   },
   "deepseek/deepseek-v4-pro-0813": {
     "input": 1.32,
@@ -320,12 +320,12 @@
     "output": 1.2
   },
   "deepseek/deepseek-v4.1-flash-1214": {
-    "input": 0.015,
-    "output": 0.06
+    "input": 0.15,
+    "output": 0.6
   },
   "deepseek/deepseek-v4.1-flash-1214:batch": {
-    "input": 0.038,
-    "output": 0.135
+    "input": 0.05,
+    "output": 0.15
   },
   "deepseek/deepseek-v4.1-flash-1214:tee": {
     "input": 0.21,
@@ -516,8 +516,8 @@
     "output": 0.1
   },
   "google/gemma-4-26b-a4b-it": {
-    "input": 0.075,
-    "output": 0.225
+    "input": 0.0455,
+    "output": 0.221
   },
   "google/gemma-4-26b-a4b-it:free": {
     "input": 0.0,
@@ -528,8 +528,8 @@
     "output": 0.117
   },
   "google/gemma-4-31b-it": {
-    "input": 0.083,
-    "output": 0.139
+    "input": 0.061,
+    "output": 0.103
   },
   "google/gemma-4-31b-it:free": {
     "input": 0.0,
@@ -1368,8 +1368,8 @@
     "output": 0.5
   },
   "qwen/qwen3-30b-a3b-instruct-2507": {
-    "input": 0.09,
-    "output": 0.3
+    "input": 0.1,
+    "output": 0.32
   },
   "qwen/qwen3-30b-a3b-instruct-2507:tee": {
     "input": 0.1,
@@ -1528,8 +1528,8 @@
     "output": 0.47
   },
   "qwen/qwen4-35b-a3b": {
-    "input": 0.02,
-    "output": 0.15
+    "input": 0.06,
+    "output": 0.36
   },
   "qwen/qwen4-35b-a3b:batch": {
     "input": 0.03,
@@ -1640,8 +1640,8 @@
     "output": 1.2505
   },
   "tencent/hy4-flash": {
-    "input": 0.035,
-    "output": 0.1405
+    "input": 0.05,
+    "output": 0.2
   },
   "tencent/hy4.1-flash": {
     "input": 0.035,
@@ -1796,12 +1796,12 @@
     "output": 6.2
   },
   "z-ai/glm-5.2": {
-    "input": 0.62,
-    "output": 2.42
+    "input": 0.065,
+    "output": 5.2
   },
   "z-ai/glm-5.3": {
-    "input": 0.45,
-    "output": 2.0
+    "input": 0.0774,
+    "output": 1.554
   },
   "z-ai/glm-5.3-flash": {
     "input": 0.075,
@@ -1864,8 +1864,8 @@
     "output": 10.0
   },
   "~deepseek/deepseek-flash-latest": {
-    "input": 0.015,
-    "output": 0.06
+    "input": 0.15,
+    "output": 0.6
   },
   "~deepseek/deepseek-flash-latest:tee": {
     "input": 0.21,
