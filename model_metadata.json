@@ -3916,6 +3916,11 @@
       "params_b": null,
       "updated": "2026-12-03"
     },
+    "z-ai/glm-5.4:tee": {
+      "intelligence_index": null,
+      "params_b": null,
+      "updated": "2027-01-01"
+    },
     "z-ai/glm-5v-turbo": {
       "intelligence_index": null,
       "params_b": null,

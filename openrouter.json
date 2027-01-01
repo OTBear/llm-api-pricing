@@ -28,8 +28,8 @@
     "output": 3.0
   },
   "amazon/ergo-1.0:batch": {
-    "input": 0.468,
-    "output": 1.403
+    "input": 0.409,
+    "output": 1.226
   },
   "amazon/ergo-1.0:tee": {
     "input": 1.6,
@@ -412,28 +412,28 @@
     "output": 4.5
   },
   "google/gemini-3.6-flash": {
-    "input": 0.75,
-    "output": 3.75
+    "input": 1.5,
+    "output": 7.5
   },
   "google/gemini-3.6-flash:batch": {
-    "input": 0.375,
-    "output": 1.875
-  },
-  "google/gemini-3.7-flash": {
     "input": 0.75,
     "output": 3.75
   },
+  "google/gemini-3.7-flash": {
+    "input": 1.5,
+    "output": 7.5
+  },
   "google/gemini-3.7-flash:batch": {
-    "input": 0.375,
-    "output": 1.875
+    "input": 0.75,
+    "output": 3.75
   },
   "google/gemini-3.8-flash": {
-    "input": 0.825,
-    "output": 4.125
+    "input": 1.65,
+    "output": 8.25
   },
   "google/gemini-3.8-flash:batch": {
-    "input": 0.375,
-    "output": 1.875
+    "input": 0.75,
+    "output": 3.75
   },
   "google/gemini-4-argon": {
     "input": 4.0,
@@ -1244,8 +1244,8 @@
     "output": 0.112
   },
   "openai/gpt-oss-safeguard-20b": {
-    "input": 0.17,
-    "output": 0.36
+    "input": 0.07,
+    "output": 0.2
   },
   "openrouter/auto": {
     "input": -1000000.0,
@@ -1412,8 +1412,8 @@
     "output": 2.08
   },
   "qwen/qwen3.5-27b": {
-    "input": 0.26,
-    "output": 2.6
+    "input": 0.195,
+    "output": 1.56
   },
   "qwen/qwen3.5-27b:tee": {
     "input": 0.225,
@@ -1444,7 +1444,7 @@
     "output": 1.8
   },
   "qwen/qwen3.6-27b": {
-    "input": 0.45,
+    "input": 0.32,
     "output": 3.2
   },
   "qwen/qwen3.6-27b:tee": {
@@ -1831,6 +1831,10 @@
     "input": 1.4,
     "output": 4.4
   },
+  "z-ai/glm-5.4:tee": {
+    "input": 1.4,
+    "output": 4.4
+  },
   "z-ai/glm-5v-turbo": {
     "input": 1.2,
     "output": 4.0
@@ -1948,7 +1952,7 @@
     "output": 0.0
   },
   "~z-ai/glm-latest:tee": {
-    "input": 1.8,
-    "output": 5.75
+    "input": 1.4,
+    "output": 4.4
   }
 }

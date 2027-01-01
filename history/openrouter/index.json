@@ -678,6 +678,7 @@
   "z-ai/glm-5.3:free": "z-ai/glm-5.3_free.jsonl",
   "z-ai/glm-5.3:tee": "z-ai/glm-5.3_tee.jsonl",
   "z-ai/glm-5.4": "z-ai/glm-5.4.jsonl",
+  "z-ai/glm-5.4:tee": "z-ai/glm-5.4_tee.jsonl",
   "z-ai/glm-5v-turbo": "z-ai/glm-5v-turbo.jsonl",
   "~anthropic/claude-fable-latest": "anthropic/claude-fable-latest.jsonl",
   "~anthropic/claude-haiku-latest": "anthropic/claude-haiku-latest.jsonl",
