@@ -3401,6 +3401,11 @@
       "params_b": null,
       "updated": "2026-11-05"
     },
+    "river/river-1-base": {
+      "intelligence_index": null,
+      "params_b": 2661.5,
+      "updated": "2027-01-02"
+    },
     "sakana/fugu-max": {
       "intelligence_index": null,
       "params_b": null,
